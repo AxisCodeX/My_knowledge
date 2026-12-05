@@ -169,6 +169,17 @@ $\therefore b= \sigma b^{'} - \omega \bar{x} + \bar{y}$
 
 
 
+## Limitation of Linear Regression
+
+- **Assumes Linearity** : It assumes a straight line relationship between input and output variable which makes it simple and interpretable but limits accuracy when when the data curves or does not follow a linear relationship .
+- **Sensitive To Outliers** : *Extreme outliers data points can pull the regression line and distorts  predictions or slope estimates.*
+- **Struggles with multicollinearity** : *When predictor variables are strongly correlated with each other , coefficients estimates becomes unstable and hard to interpret.*
+- **Relies on strict assumption** : *Standard Ordinary linear regression works best when errors have constant variance(homoskedasticity), are independent across observations and are roughly normally distributed.*
+- **Focuses on the average**: *It estimates the mean of the target variable rather than extreme tails or shifting distributions, which can miss important behavior in skewed data.*
+- **Risky outside your data range:** *It blindly assumes that the straight line patter inside our training data continues forever*
+- **Prone to underfitting or overfitting:** *Too few features or overly simplistic terms underfit complex data, while adding too many noisy or irrelevant features can overfit. *
+- **Correlation isn't causation**: *A strong fit doesn't prove one variable causes another *
+
 
 
 
