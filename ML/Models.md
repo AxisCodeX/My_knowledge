@@ -1,9 +1,11 @@
-
+## Linear Models
 [[Linear Regression]]
 [[Logistic Regression]]
+
+
+## Other Models
 [[KNN]]
 [[Support Vector Machine | SVM]]
-
 
 ## Trees
 
