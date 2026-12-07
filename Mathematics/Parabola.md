@@ -20,7 +20,20 @@ $(x - h)^2 = 4b(y - k)$
 
 
 Vertex form :
-$y = a(x - h)^2 + k$ -- Vertex at $(h,k)$
+
+Direction Right:
+$(y - k)^2 = 4a(x - h)$  $x = h-a$
+
+
+Direction Left:
+$(y-k)^2 = -4a(x-h)$  $\text{directrix } x = h+a$
+
+Direction Upward
+$(x - h)^2  =  4a(y - k)$  $\text{directrix } y = k-a$
+
+Direction Downward
+$(x - h)^2 = -4a(y - k)$  $\text{directrix } y = k + a$
+
 
 Standard Quadratic Form:
 $y = ax^2 + bx + x$ ,  $x = \frac{-b}{2a}$
@@ -60,3 +73,27 @@ A cord passing through the focus of a parabola is called the focal cord,
 The  cord which is perpendicular to  the axis of symmetry and passes through the focus is called latus rectum  
 
 ![[parabola_example_4.png|577]]
+
+Equation of tangent to the parabola $y^2 = 4ax$  at $(x_1 , y_1)$
+
+$$\boxed{\therefore yy_1 = 2a(x + x1)}$$
+
+Equation of tangent in slope form 
+$$\boxed{\therefore y = mx + \frac{a}{m}} $$
+
+Condition of tangency of a straight line $y = mx + c$ to a parabola $y^2 = 4ax$
+
+$$\boxed{ \therefore c = \frac{a}{m}}$$
+
+
+
+Point of contact 
+
+$$\boxed{\therefore (\frac{a}{m^2} , \frac{2a}{m})}$$
+
+The equation of normal at the point $(x_1,y_1)$ of the parabola $y^2 = 4ax$ 
+
+$$\boxed{\therefore y-y_1 = -\frac{y_1}{2a}(x - x_1)}$$
+The equation of normal in slope form
+
+$$\boxed {\therefore y = mx - 2am - am^3}$$
