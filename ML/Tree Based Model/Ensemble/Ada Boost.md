@@ -1,6 +1,6 @@
 
 
-Ada Boost is a ensemble machine learning model that builds tree(weak learners) sequentially , each tree trying  harder to correctly predict observation which previous tree failed.
+Ada Boost is a ensemble machine learning model that builds [[Decision Tree |trees]](weak learners) sequentially , each tree trying  harder to correctly predict observation which previous tree failed.
 
 
 Ada boost builds n no of weak learners usually just a stump , and then aggregate the prediction from all the weak learners to make final prediction.
@@ -19,7 +19,7 @@ Sample weight define the importance of observation.
 
 Initially all the observation receives a sample weight of $\frac{1}{n}$ ,where n = no of observation in the training set
 
-
+---
 ### Creating First Stump
 
 The tree built by Ada Boost are called weak learners , because they simple and mostly contain $1-2$ node .
@@ -69,7 +69,7 @@ We calculate the weighted average of these normalized errors:
 $$ E_t=\sum_{i=1}^{N}w_iL_i$$
 
  
-
+---
 ### Assigning Importance to Stump
 
 Each tree receives a importance value usually represented by $\alpha$ which decides how much each tree gets to contribute in the final prediction
@@ -98,7 +98,7 @@ $$\boxed{\alpha_t=\ln\left(\frac{1}{\beta_t}\right)}$$
 
 > [!note] During Training we discard the learners whose $\alpha \le 0$
 
-
+---
 ### Updating the weights 
 
 
@@ -138,7 +138,7 @@ $w_i^{new}=w_i^{old}e^{\alpha_t}$
 After updating the weight we normalize it so the total error sums to 1
 
 $$
-	\omega_{i} = \frac{w_i^{new}}{\omega_{total_{error}}}  
+	\omega_{i} = \frac{w_i^{new}}{\omega_{total_{updated weights}}}  
 $$
 
 
@@ -150,14 +150,30 @@ First, it normalizes the errors:
 The sample-weight update is:
 
 $$ \boxed{ w_i^{new}=w_i^{old}\beta_t^{(1-L_i)} }$$
-
+---
 
 
 ### Repeat the cycle
 
 Now the new learner is trained on these new sample weights  
 
+---
+## Final Prediction 
 
 
+
+**For classification**
+
+For classification every tree casts a vote to one of the class and the class with the highest vote wins 
+
+$$H(x) = \sum_{i = 1}^n \alpha h_t(x)$$
+
+
+
+**For regression**
+
+AdaBoost.R2 uses a weighted median of predictions
+Every tree predicts a value 
+The predictions are a arranged in ascending order and the median is picked as the final prediction 
 
 
