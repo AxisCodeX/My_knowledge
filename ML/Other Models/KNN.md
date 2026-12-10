@@ -74,6 +74,7 @@ $$
 
 
 - It fails to correctly recognize rare cases 
+- Units of features can effect the prediction , so it is preferred to perform feature scaling before training a KNN model.
 
 
 
