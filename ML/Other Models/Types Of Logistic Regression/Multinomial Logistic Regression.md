@@ -100,13 +100,28 @@ $$
 then,\\
 \frac{\partial L}{\partial p} &= \frac{\partial }{\partial P}(-\sum_i^n(y_i \log{(p_i)})) = -\frac{y_i}{p_i}\\
 Now,\\
-\frac{\partial L}{\partial Z_k} \\
-&\text{case 1) i = k, we are differentiating the probability w.r.t ot the same logit}\\
-\frac{\partial P_i}{\partial Z_I} = \frac{\partial}{\partial Z_i}(\frac{e^{z_i}}{\sum_j(e^{z_j})})\\
+\frac{\partial L}{\partial Z_k} \\ \end{aligned}$$
+
+**case 1, i = k, we are differentiating the probability w.r.t  the same logit**
+$$\begin{aligned}
+\frac{\partial P_i}{\partial Z_I} &= \frac{\partial}{\partial Z_i}(\frac{e^{z_i}}{\sum_j(e^{z_j})})\\
+
+&\text{suppose we have three class then,}\\
+&= \frac{\partial}{\partial z_0}(\frac{e^{z_0}}{e^{z_0}+ e^{z_1} +e^{ z_2}})\\
+&= \frac{\partial}{\partial z_0}(e^{z_0})(e^{z_0} + e^{z_1}+ e^{z_2})^{-1}\\
+&=  \frac{\partial}{\partial z_0}((e^{z_0})*(e^{z_0} + e^{z_1}+ e^{z_2})^{-1}) +  \frac{\partial}{\partial z_0} (e^{z_0} + e^{z_1}+ e^{z_2})^{-1} *e^{z_0}\\
+&=  \frac{e^{z_0}}{e^{z_0} + e^{z_1} + e^{z_2}} - e^{z_0}\frac{e^{z_0}}{(e^{z_0} + e^{z_1} + e^{z_2} )^2}\\
+&= p - p^2\\
+&= p(1 - p)
+
+
 
 
 
 
 \end{aligned}
 $$
+
+**Case 2 , we are differentiating with different logit**
+
 
