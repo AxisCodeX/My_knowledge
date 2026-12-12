@@ -183,7 +183,7 @@ $\boxed{ \frac{\partial L}{\partial b_i}=p_i-y_i }$
 
 $W_{\text{new}}=W-\eta\frac{\partial L}{\partial W}$
 
-
+where $\eta$ is the learning rate which controls the update happening at each iteration , the optimal value for $\eta$ is found from [[cross validation]]
 
 **Now we recreate the process till our loss function converges**
 

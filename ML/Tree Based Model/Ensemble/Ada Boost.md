@@ -166,8 +166,8 @@ Now the new learner is trained on these new sample weights
 
 For classification every tree casts a vote to one of the class and the class with the highest vote wins 
 
-$$H(x) = \sum_{i = 1}^n \alpha h_t(x)$$
-
+$$H(x) =H_{1}(x) + \eta \sum_{i = 1}^n \alpha h_t(x)$$
+where $\eta$ is the learning rate whose optimal  value is found from [[cross validation]]  
 
 
 **For regression**
@@ -177,3 +177,5 @@ Every tree predicts a value
 The predictions are a arranged in ascending order and the median is picked as the final prediction 
 
 
+
+> [!note] the optimal value for all the hyper parameter are found through [[cross validation]]
